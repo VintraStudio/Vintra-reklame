@@ -1,0 +1,21 @@
+{
+  "name": "vintra-reklame",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "meta": "node meta.cjs",
+    "tiktok": "node tiktok.cjs",
+    "tiktok:fredag": "node tiktok-fredag.cjs",
+    "tiktok:kopper": "node tiktok-kopper.cjs",
+    "build": "node render.cjs",
+    "preview": "node render.cjs --preview",
+    "dev": "node serve.cjs",
+    "test": "node test.cjs"
+  },
+  "dependencies": {
+    "@ffmpeg-installer/win32-x64": "^4.1.0",
+    "@fontsource/dm-sans": "^5.3.1",
+    "@napi-rs/canvas": "^0.1.80",
+    "playwright-core": "^1.51.1"
+  }
+}

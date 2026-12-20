@@ -1,0 +1,10 @@
+node_modules/
+.preview/
+*.pcm
+*.log
+.env
+.env.*
+!.env.example
+.npmrc
+.DS_Store
+Thumbs.db
